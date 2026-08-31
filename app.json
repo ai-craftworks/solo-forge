@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Solo Forge",
+    "slug": "solo-forge",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0E1A",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.bhaswanth.soloforge",
+      "backgroundColor": "#0A0E1A",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Solo Forge to save exported images and GIFs to your gallery.",
+          "savePhotosPermission": "Allow Solo Forge to save exported images and GIFs to your gallery."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
